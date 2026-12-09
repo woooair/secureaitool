@@ -1,0 +1,279 @@
+# SecureAITool
+
+> Free, browser-local AI & web security tools plus practitioner guides.
+
+## Tools
+
+- [Prompt Injection Scanner](https://secureaitool.com/tools/prompt-injection-scan/): prompt injection, ignore previous, jailbreak, llm attack
+- [Prompt Security Checklist](https://secureaitool.com/tools/prompt-security-checklist/): prompt checklist, system prompt hardening
+- [RAG Security Checklist](https://secureaitool.com/tools/rag-security-checklist/): rag security, retrieval poisoning, document poisoning
+- [AI Agent Permission Matrix](https://secureaitool.com/tools/agent-permission-matrix/): agent permissions, tool access, autonomous agent
+- [LLM Output PII / Secret Filter](https://secureaitool.com/tools/llm-output-pii/): llm output filter, dlp, data leakage model
+- [LLM Token Cost Calculator](https://secureaitool.com/tools/token-cost-calculator/): token cost, llm pricing, api spend
+- [Guardrail Rule Generator](https://secureaitool.com/tools/guardrail-rule-generator/): guardrails, content filter rules, llm policy
+- [MCP Configuration Scanner](https://secureaitool.com/tools/mcp-config-scanner/): mcp, model context protocol, mcp server security
+- [Prompt Red-Team Test Generator](https://secureaitool.com/tools/prompt-redteam/): red team prompts, llm testing, adversarial cases
+- [LLM Response Evaluator](https://secureaitool.com/tools/llm-evaluator/): llm eval, answer grading, hallucination check
+- [OWASP LLM Top 10 Mapper](https://secureaitool.com/tools/owasp-llm-mapper/): owasp llm top10, llm risk mapping
+- [Temperature & Sampling Advisor](https://secureaitool.com/tools/temperature-explainer/): temperature, llm deterministic, sampling
+- [AI Vendor Security Questionnaire](https://secureaitool.com/tools/ai-vendor-questionnaire/): vendor questionnaire, ai procurement, third party ai
+- [Embedding Cost Calculator](https://secureaitool.com/tools/embedding-cost/): embedding cost, vector pricing, rag budget
+- [Prompt Length / Token Estimator](https://secureaitool.com/tools/prompt-length/): token estimate, prompt size, context window
+- [AI Incident Timeline Builder](https://secureaitool.com/tools/ai-incident-timeline/): incident timeline, llm outage, security event log
+- [AES-GCM Encrypt / Decrypt](https://secureaitool.com/tools/aes-encrypt-decrypt/): aes, encrypt, gcm, authenticated encryption
+- [RSA Key Pair Generator](https://secureaitool.com/tools/rsa-keygen/): rsa, key pair, pem, public private key
+- [ECDSA (P-256) Key Generator](https://secureaitool.com/tools/ecdsa-keygen/): ecdsa, p-256, elliptic curve, signing key
+- [RSA-PSS Sign / Verify](https://secureaitool.com/tools/rsa-sign-verify/): rsa-pss, digital signature, sign message
+- [ECDH Shared Secret Demo](https://secureaitool.com/tools/ecdh-secret/): ecdh, key exchange, shared secret
+- [RSA-OAEP Encrypt / Decrypt Demo](https://secureaitool.com/tools/rsa-oaep-encrypt/): rsa-oaep, asymmetric encryption, public key encrypt
+- [XOR Cipher](https://secureaitool.com/tools/xor-cipher/): xor, symmetric cipher, repeating key
+- [Caesar Cipher](https://secureaitool.com/tools/caesar-cipher/): caesar, shift cipher, rot
+- [Vigenère Cipher](https://secureaitool.com/tools/vigenere-cipher/): vigenere, polyalphabetic cipher
+- [ROT13](https://secureaitool.com/tools/rot13/): rot13, obfuscation
+- [JWT Decoder](https://secureaitool.com/tools/jwt-decoder/): jwt decode, json web token, claims
+- [JWT Security Risk Scanner](https://secureaitool.com/tools/jwt-security-scan/): jwt security, none algorithm, weak jwt, exp claim
+- [JWT HS256 Signer](https://secureaitool.com/tools/jwt-hs256-signer/): jwt sign, hs256, hmac jwt
+- [OAuth PKCE Generator](https://secureaitool.com/tools/oauth-pkce/): pkce, oauth, code verifier, code challenge
+- [Webhook Signature Verifier](https://secureaitool.com/tools/webhook-signature-verify/): webhook verify, hmac compare, github shopify signature
+- [Key Length & Algorithm Advisor](https://secureaitool.com/tools/key-size-advisor/): key size, rsa 2048, algorithm comparison, nist
+- [Base64 Encode / Decode](https://secureaitool.com/tools/base64-encode-decode/): base64, encode, decode, utf8
+- [Base64URL Encode / Decode](https://secureaitool.com/tools/base64url/): base64url, jwt, token encoding
+- [URL Encode / Decode](https://secureaitool.com/tools/url-encode/): url encode, percent encoding, query string
+- [HTML Entity Encode / Decode](https://secureaitool.com/tools/html-entities/): html entities, xss encoding, escape
+- [Hex Encode / Decode](https://secureaitool.com/tools/hex-encode/): hex, hexadecimal, binary text
+- [Text to Binary / Binary to Text](https://secureaitool.com/tools/binary-converter/): binary, bits, ascii binary
+- [Number Base Converter](https://secureaitool.com/tools/number-base-converter/): hex decimal binary octal, base conversion, radix
+- [Unicode Escape / Unescape](https://secureaitool.com/tools/unicode-escape/): unicode, \\u escape, javascript string
+- [Morse Code Translator](https://secureaitool.com/tools/morse-code/): morse, telegraph, cw
+- [JSON Formatter & Validator](https://secureaitool.com/tools/json-formatter/): json, pretty print, beautify, minify
+- [JSON Validator](https://secureaitool.com/tools/json-validator/): json validator, json error, syntax check
+- [JSON to CSV Converter](https://secureaitool.com/tools/json-to-csv/): json csv, array of objects, export
+- [CSV to JSON Converter](https://secureaitool.com/tools/csv-to-json/): csv json, parse csv, headers
+- [Case Converter](https://secureaitool.com/tools/case-converter/): camelcase, snake_case, uppercase, kebab
+- [URL Slug Generator](https://secureaitool.com/tools/slug-generator/): slug, permalink, seo url
+- [Text Diff Checker](https://secureaitool.com/tools/text-diff/): diff, compare text, line difference
+- [JSON Diff](https://secureaitool.com/tools/json-diff/): json diff, compare objects, config change
+- [Regex Tester](https://secureaitool.com/tools/regex-tester/): regex, regular expression, pattern match
+- [Lorem Ipsum Generator](https://secureaitool.com/tools/lorem-ipsum/): lorem ipsum, placeholder text, dummy content
+- [Base32 Encode / Decode](https://secureaitool.com/tools/base32-codec/): base32, rfc4648
+- [Punycode / IDN Converter](https://secureaitool.com/tools/punycode-converter/): punycode, idn, xn--
+- [Query String ↔ JSON Converter](https://secureaitool.com/tools/query-json/): query string, params json, search params
+- [Gzip Compress / Decompress (Text)](https://secureaitool.com/tools/gzip-string/): gzip, compressionstream, deflate
+- [HKDF Key Derivation](https://secureaitool.com/tools/hkdf-derive/): hkdf, rfc5869, key expansion
+- [Random Prime Generator](https://secureaitool.com/tools/random-prime/): prime number, miller rabin, crypto prime
+- [JSON Web Key (JWK) Generator](https://secureaitool.com/tools/jwk-generator/): jwk, json web key, jose
+- [HSTS Preload Readiness Checker](https://secureaitool.com/tools/hsts-preload/): hsts preload, max-age, includesubdomains
+- [Cache-Control Header Builder](https://secureaitool.com/tools/cache-control-builder/): cache-control, no-store, cdn caching
+- [MIME Content-Type Reference](https://secureaitool.com/tools/content-type-reference/): mime types, content-type, media type
+- [HTTP Method Reference](https://secureaitool.com/tools/http-method-reference/): http methods, get post put delete, safe idempotent
+- [Context Window Budget Planner](https://secureaitool.com/tools/context-window/): context window, token budget, prompt limits
+- [AI Cost Forecast (12 Months)](https://secureaitool.com/tools/ai-cost-forecast/): ai budget, llm forecast, growth cost
+- [Prompt Template Filler](https://secureaitool.com/tools/prompt-template/): prompt template, variables, templating
+- [Agent Blast Radius Calculator](https://secureaitool.com/tools/blast-radius/): blast radius, agent risk, permission impact
+- [IPv6 Address Analyzer](https://secureaitool.com/tools/ipv6-analyzer/): ipv6, address classification, inet6
+- [Bandwidth & Transfer Time Calculator](https://secureaitool.com/tools/bandwidth-calc/): bandwidth, download time, transfer
+- [DNS-over-HTTPS Endpoint Reference](https://secureaitool.com/tools/dns-https/): doh, encrypted dns, dns over https
+- [CVE Identifier Validator](https://secureaitool.com/tools/cve-validator/): cve id, cve format, vulnerability id
+- [Open Source License Identifier (SPDX)](https://secureaitool.com/tools/license-identifier/): spdx license, mit gpl apache, license compliance
+- [UUID v7 (Time-Sorted) Generator](https://secureaitool.com/tools/uuid-v7/): uuid v7, sortable uuid, time ordered
+- [ULID Generator](https://secureaitool.com/tools/ulid-generator/): ulid, lexicographic id, crockford
+- [Nano-Style ID Generator](https://secureaitool.com/tools/nano-id/): nanoid, short id, url safe id
+- [Cron Next-Run Estimator](https://secureaitool.com/tools/cron-next-run/): cron next, schedule next run
+- [Data URI Generator](https://secureaitool.com/tools/data-uri/): data uri, inline data, base64 embed
+- [JSON Path Getter](https://secureaitool.com/tools/json-path/): json path, nested value, dot notation
+- [Batch Base64 (One Item Per Line)](https://secureaitool.com/tools/base64-batch/): batch base64, bulk encode, bulk decode
+- [Security Question Generator](https://secureaitool.com/tools/security-question/): security questions, knowledge based auth
+- [PEM to JWK Converter (Public Key)](https://secureaitool.com/tools/pem-jwk/): pem jwk, spki jwk, key conversion
+- [String Inspector (Code Points & Hidden Chars)](https://secureaitool.com/tools/ascii-inspector/): string inspect, code points, hidden characters, zero width
+- [Batch URL Host Extractor](https://secureaitool.com/tools/url-parse-batch/): batch url, bulk host, domain extract
+- [Hash / Checksum Comparison](https://secureaitool.com/tools/hash-compare/): hash compare, checksum verify, constant time
+- [Token Lifetime (TTL) Advisor](https://secureaitool.com/tools/jwt-ttl/): token ttl, access token lifetime, refresh window
+- [HTTP Header Size Calculator](https://secureaitool.com/tools/header-size/): header size, cookie overhead, 8kb limit
+- [Deduplicate Lines](https://secureaitool.com/tools/text-dedupe-lines/): dedupe, unique lines, remove duplicates
+- [Sort Lines](https://secureaitool.com/tools/text-sort-lines/): sort lines, alphabetical, numeric sort
+- [Line Statistics](https://secureaitool.com/tools/text-line-stats/): line count, longest line, blank lines
+- [Whitespace Cleaner](https://secureaitool.com/tools/whitespace-cleaner/): trim whitespace, trailing spaces, normalize spaces
+- [Zero-Width Character Remover](https://secureaitool.com/tools/zero-width-remover/): zero width, invisible chars, u200b
+- [Line Ending Converter (LF / CRLF)](https://secureaitool.com/tools/line-ending-converter/): lf crlf, line endings, newline
+- [Reverse Text](https://secureaitool.com/tools/text-reverse/): reverse, backwards text
+- [Text Truncator with Ellipsis](https://secureaitool.com/tools/text-truncate/): truncate, ellipsis, max length
+- [Full-Width / Half-Width Converter](https://secureaitool.com/tools/fullwidth-halfwidth/): fullwidth, halfwidth, zenkaku
+- [Text Split / Chunk Tool](https://secureaitool.com/tools/text-split/): split chunks, fixed size, batch text
+- [Base58 Encode / Decode](https://secureaitool.com/tools/base58-codec/): base58, bitcoin encoding
+- [Ascii85 / Base85 Encode](https://secureaitool.com/tools/ascii85-codec/): ascii85, base85, postscript
+- [Atbash Cipher](https://secureaitool.com/tools/atbash-cipher/): atbash, hebrew cipher, reverse alphabet
+- [Rail Fence Cipher](https://secureaitool.com/tools/rail-fence-cipher/): rail fence, zigzag cipher
+- [Bacon Cipher](https://secureaitool.com/tools/bacon-cipher/): bacon, steganography cipher
+- [Cryptographic Salt Generator](https://secureaitool.com/tools/salt-generator/): salt, unique salt, password salt
+- [Dice Roller & Entropy](https://secureaitool.com/tools/dice-roller/): dice, d6, entropy dice
+- [CSP Nonce Generator](https://secureaitool.com/tools/csp-nonce/): csp nonce, nonce based csp
+- [robots.txt Rule Builder](https://secureaitool.com/tools/robots-builder/): robots txt, crawl rules, disallow
+- [Set-Cookie Attribute Builder](https://secureaitool.com/tools/cookie-attribute-builder/): set-cookie builder, cookie flags
+- [IP Range to CIDR Converter](https://secureaitool.com/tools/ip-range-cidr/): range to cidr, ip block, start end cidr
+- [CIDR Aggregator / Summarizer](https://secureaitool.com/tools/cidr-aggregator/): cidr aggregate, supernet, route summary
+- [Port Range Size Calculator](https://secureaitool.com/tools/port-range/): port range, count ports
+- [Domain Length Checker](https://secureaitool.com/tools/domain-length/): domain length, max 253, label 63
+- [HTTP Header Reference](https://secureaitool.com/tools/header-reference/): header reference, common headers
+- [Batch Status Code Explainer](https://secureaitool.com/tools/status-batch/): batch status, multiple codes
+- [JSON to YAML Converter (basic)](https://secureaitool.com/tools/json-yaml/): json yaml, yaml output
+- [YAML to JSON Converter (basic)](https://secureaitool.com/tools/yaml-json/): yaml json, parse yaml
+- [Markdown to HTML (basic)](https://secureaitool.com/tools/markdown-html/): markdown html, md converter
+- [CSV to SQL INSERT Statements](https://secureaitool.com/tools/csv-sql/): csv sql, insert generator
+- [Batch Epoch Converter](https://secureaitool.com/tools/timestamp-batch/): batch epoch, timestamps
+- [Batch Cron Explainer](https://secureaitool.com/tools/cron-batch/): batch cron, cron fields
+- [Regex Escape Tool](https://secureaitool.com/tools/regex-escape/): escape regex, literal pattern
+- [Common Log Format Parser](https://secureaitool.com/tools/log-parser/): apache nginx log, log parser
+- [Data Size Unit Converter](https://secureaitool.com/tools/data-size/): bytes kb mb gb, storage units
+- [Length / Distance Unit Converter](https://secureaitool.com/tools/unit-converter/): unit converter, miles km, feet meters
+- [Color Shade / Palette Generator](https://secureaitool.com/tools/color-palette/): color shades, palette, tints
+- [Model Card Generator](https://secureaitool.com/tools/model-card/): model card, model documentation
+- [AI Risk Register Builder](https://secureaitool.com/tools/ai-risk-register/): risk register, ai governance
+- [Training Dataset Masker](https://secureaitool.com/tools/dataset-mask/): dataset masking, anonymize training
+- [Classification Eval Metrics Calculator](https://secureaitool.com/tools/eval-metrics/): precision recall, f1, accuracy
+- [Percentage Calculator](https://secureaitool.com/tools/percentage-calculator/): percentage, percent change
+- [LLM Pricing Table Generator](https://secureaitool.com/tools/model-pricing-table/): pricing table, model comparison
+- [Prompt Version Diff](https://secureaitool.com/tools/prompt-version/): prompt version, prompt diff
+- [LLM Output Review Checklist](https://secureaitool.com/tools/output-review/): output review, content safety
+- [Training Data Risk Checklist](https://secureaitool.com/tools/training-data-risk/): training risk, data provenance
+- [IP Address Analyzer](https://secureaitool.com/tools/ip-analyzer/): ip address, private public ip, loopback, ipv4
+- [CIDR Range Calculator](https://secureaitool.com/tools/cidr-calculator/): cidr, ip range, network address, host count
+- [Subnet Planner](https://secureaitool.com/tools/subnet-planner/): subnet, vlsm, split network
+- [MAC Address Validator](https://secureaitool.com/tools/mac-validator/): mac address, oui, ethernet
+- [IAM Policy Validator](https://secureaitool.com/tools/iam-policy-check/): aws iam, policy json, wildcard action, principal
+- [S3 Bucket Policy Checker](https://secureaitool.com/tools/s3-policy-check/): s3 policy, public bucket, s3 security
+- [Nginx Config Auditor](https://secureaitool.com/tools/nginx-audit/): nginx, server hardening, tls config
+- [Kubernetes Manifest Check](https://secureaitool.com/tools/k8s-check/): kubernetes, k8s security, pod security, privileged
+- [Terraform Security Checklist](https://secureaitool.com/tools/terraform-check/): terraform, iac security, open bucket
+- [Log Data Masker](https://secureaitool.com/tools/log-masker/): log masking, redact logs, pii logs
+- [Rate Limit Calculator](https://secureaitool.com/tools/rate-limit/): rate limit, token bucket, requests per second
+- [User-Agent Parser](https://secureaitool.com/tools/user-agent-parser/): user agent, browser detection, bot detection
+- [DNS Record Type Explainer](https://secureaitool.com/tools/dns-explainer/): dns records, mx txt cname, nameserver
+- [TCP/UDP Port Reference](https://secureaitool.com/tools/port-reference/): port number, well-known ports, service port
+- [HTTP Status Code Reference](https://secureaitool.com/tools/http-status/): http status codes, 404 500 301, response codes
+- [Cron Expression Explainer](https://secureaitool.com/tools/cron-explainer/): cron, schedule expression, crontab
+- [Unix Epoch Converter](https://secureaitool.com/tools/epoch-converter/): epoch, unix timestamp, utc time
+- [Word & Character Counter](https://secureaitool.com/tools/word-counter/): word count, character count, reading time
+- [HEX / RGB Color Converter](https://secureaitool.com/tools/color-converter/): hex rgb, color converter, css colors
+- [package.json / Lockfile Risk Audit](https://secureaitool.com/tools/lockfile-audit/): package.json audit, dependency risk, supply chain
+- [Semantic Version Checker](https://secureaitool.com/tools/semver-check/): semver, version compare, major minor patch
+- [Vulnerability Priority (CVSS-style) Calculator](https://secureaitool.com/tools/cvss-calc/): cvss, vulnerability severity, priority score
+- [Threat Model Canvas](https://secureaitool.com/tools/threat-model/): threat modeling, stride, attack surface
+- [File Upload Security Check](https://secureaitool.com/tools/file-upload-check/): file upload, webshell, mime validation, upload security
+- [Email Syntax Validator](https://secureaitool.com/tools/email-validator/): email validation, rfc5322, address check
+- [Backup Policy Planner](https://secureaitool.com/tools/backup-policy/): backup, 3-2-1 rule, rpo rto, disaster recovery
+- [Hash Type Identifier](https://secureaitool.com/tools/hash-identifier/): hash identify, what hash is this, hash length
+- [Password Generator](https://secureaitool.com/tools/password-generator/): password, generator, random, strong password
+- [Passphrase Generator](https://secureaitool.com/tools/passphrase-generator/): passphrase, diceware, memorable password
+- [Password Strength Checker](https://secureaitool.com/tools/password-strength-checker/): password strength, entropy, weak password
+- [Password Policy Simulator](https://secureaitool.com/tools/password-policy-simulator/): password policy, compliance, nist
+- [PIN Generator](https://secureaitool.com/tools/pin-generator/): pin, security code, banking pin
+- [Weak Password Dictionary Check](https://secureaitool.com/tools/weak-password-dictionary/): common passwords, dictionary attack, rockyou
+- [MD5 Hash Generator](https://secureaitool.com/tools/md5-hash/): md5, hash, checksum
+- [SHA Hash Generator (1/256/384/512)](https://secureaitool.com/tools/sha-hash-generator/): sha256, sha512, sha1, hash
+- [HMAC Generator](https://secureaitool.com/tools/hmac-generator/): hmac, webhook, signature, shared secret
+- [PBKDF2 Key Derivation](https://secureaitool.com/tools/pbkdf2-derive/): pbkdf2, key stretching, salt, password hashing
+- [CRC32 Checksum](https://secureaitool.com/tools/crc32-checksum/): crc32, checksum, error detection
+- [File Hash / Checksum Calculator](https://secureaitool.com/tools/file-checksum/): file hash, sha256 file, integrity, download verification
+- [Entropy Calculator](https://secureaitool.com/tools/entropy-calculator/): entropy, bits, randomness
+- [Secure Username Generator](https://secureaitool.com/tools/username-generator/): username, handle, anonymous identity
+- [Random Token Generator](https://secureaitool.com/tools/random-token/): token, nonce, secret, session id
+- [API Key Generator](https://secureaitool.com/tools/api-key-generator/): api key, service credential
+- [UUID v4 Generator](https://secureaitool.com/tools/uuid-generator/): uuid, guid, unique identifier
+- [Random Bytes Generator](https://secureaitool.com/tools/random-bytes/): random bytes, csprng, crypto random
+- [Security Headers Analyzer](https://secureaitool.com/tools/security-headers/): security headers, hsts, x-frame-options, header score
+- [Content-Security-Policy Builder](https://secureaitool.com/tools/csp-builder/): csp builder, content security policy generator
+- [CSP Analyzer](https://secureaitool.com/tools/csp-analyzer/): csp analyze, unsafe-inline, csp bypass
+- [SRI Hash Generator](https://secureaitool.com/tools/sri-generator/): sri, subresource integrity, integrity attribute
+- [CORS Misconfiguration Checker](https://secureaitool.com/tools/cors-checker/): cors, access-control-allow-origin, credentialed request
+- [Cookie Security Scanner](https://secureaitool.com/tools/cookie-scanner/): set-cookie, secure cookie, httponly, samesite
+- [Open Redirect Risk Tester](https://secureaitool.com/tools/open-redirect/): open redirect, url parameter, phishing redirect
+- [SSRF Target Address Detector](https://secureaitool.com/tools/ssrf-detector/): ssrf, 169.254.169.254, localhost, internal ip
+- [Homoglyph / IDN Phishing Domain Detector](https://secureaitool.com/tools/homoglyph-phishing/): homoglyph, idn, lookalike domain, typosquatting
+- [Secret / API Key Leak Scanner](https://secureaitool.com/tools/secret-scanner/): secret scanning, api key leak, aws key, token in code
+- [XSS Payload Encoder](https://secureaitool.com/tools/xss-encoder/): xss encode, htmlspecialchars, context encoding
+- [SQL Injection Pattern Detector](https://secureaitool.com/tools/sqli-pattern/): sql injection, union select, 1=1, sqli test
+- [URL Parser & Analyzer](https://secureaitool.com/tools/url-parser/): url parser, query parameters, url components
+- [TLS Cipher Suite Grader](https://secureaitool.com/tools/tls-cipher/): tls cipher, rc4, 3des, forward secrecy
+- [PEM Certificate Decoder](https://secureaitool.com/tools/cert-decoder/): certificate decoder, pem, x509, public key
+- [CAA DNS Record Builder](https://secureaitool.com/tools/caa-builder/): caa record, certificate authority, dns
+- [Permissions-Policy Builder](https://secureaitool.com/tools/permissions-policy/): permissions policy, feature policy, camera microphone
+- [CSRF Token Helper](https://secureaitool.com/tools/csrf-helper/): csrf token, synchronizer token, double submit
+- [Clickjacking Protection Check](https://secureaitool.com/tools/clickjacking-check/): clickjacking, frame-ancestors, x-frame-options
+- [Mixed Content Scanner](https://secureaitool.com/tools/mixed-content/): mixed content, http resource on https, insecure content
+- [PII Scanner](https://secureaitool.com/tools/pii-scanner/): pii, email phone ssn, personal data, gdpr
+- [Robots Meta Tag Builder](https://secureaitool.com/tools/robots-meta/): robots meta, noindex nofollow, snippet control
+- [Referrer-Policy Builder](https://secureaitool.com/tools/referrer-policy/): referrer-policy, referrer leakage
+- [X-Frame-Options Builder](https://secureaitool.com/tools/xframe-builder/): x-frame-options, deny, sameorigin
+
+## Guides
+
+- [Web Security Checklist for SaaS Developers (2026)](https://secureaitool.com/guides/saas-security-checklist/): A practical, copy-paste web application security checklist covering transport, headers, auth, input handling, 
+- [Prompt Injection Real-World Case Study: How a Support Bot Leaked Internal Notes](https://secureaitool.com/guides/prompt-injection-case-study/): A reconstructed case study showing how indirect prompt injection reached a customer-support agent, what data w
+- [OWASP LLM Top 10 Explained for Engineering Teams](https://secureaitool.com/guides/owasp-llm-top10/): Plain-English breakdown of the OWASP Top 10 for LLM applications, with example failures and the concrete contr
+- [RAG Security: Risks and Mitigations for Retrieval-Augmented Generation](https://secureaitool.com/guides/rag-security/): How RAG pipelines fail — document poisoning, cross-tenant retrieval, embedding leakage — and the architecture 
+- [WAF Comparison: Cloudflare vs Bunny vs Fastly vs AWS](https://secureaitool.com/guides/waf-comparison/): Side-by-side comparison of managed WAF/CDN platforms on rules, pricing, developer ergonomics and bot managemen
+- [Password Manager Security Comparison (2026)](https://secureaitool.com/guides/password-manager-comparison/): Compare Bitwarden, 1Password, KeePassXC and browser-built-in managers on architecture, audits, sharing and rec
+- [AI Red Team Testing Methodology: A Repeatable Workflow](https://secureaitool.com/guides/ai-red-team-methodology/): A structured red-team methodology for LLM applications covering scoping, threat enumeration, attack execution,
+- [Common Web Vulnerability Cheat Sheet: XSS, CSRF, SSRF, IDOR](https://secureaitool.com/guides/web-vulnerability-cheat-sheet/): Quick reference for the four most common web vulnerabilities: how they work, how to detect them, and the fix t
+- [MCP Security Hardening Guide for Model Context Protocol](https://secureaitool.com/guides/mcp-security/): How to harden MCP servers and clients: tool allowlists, credential handling, transport security and configurat
+- [Agentic AI Security Checklist](https://secureaitool.com/guides/agentic-ai-checklist/): Security controls for autonomous agents: permission boundaries, human approval, logging, containment and kill 
+- [API Security Testing Checklist](https://secureaitool.com/guides/api-security-testing/): Hands-on checklist for REST and GraphQL API testing: authentication, object authorization, injection, rate lim
+- [SBOM and SLSA Explained: Supply Chain Security Basics](https://secureaitool.com/guides/sbom-slsa/): What software bills of materials and SLSA levels mean, why they matter, and how a small team starts producing 
+- [Cloud Misconfiguration Case Studies and Fixes](https://secureaitool.com/guides/cloud-misconfiguration/): Reconstructed cases of public storage, over-privileged IAM, exposed metadata and open security groups, with th
+- [Startup Security Stack on a Budget](https://secureaitool.com/guides/startup-security-stack/): A prioritized, mostly free security tool stack for early-stage startups, ordered by risk reduction per dollar.
+- [API Key Leak Prevention: Detection and Response Guide](https://secureaitool.com/guides/api-key-leak-prevention/): How API keys leak, how to scan for them, and the runbook for rotating a leaked key without downtime.
+- [Kubernetes Security Checklist](https://secureaitool.com/guides/kubernetes-checklist/): Pod, network and RBAC hardening checklist for production Kubernetes clusters.
+- [Terraform Security Best Practices](https://secureaitool.com/guides/terraform-best-practices/): Practical IaC security: state protection, policy checks, least-privilege infrastructure and module governance.
+- [Nginx Hardening Guide](https://secureaitool.com/guides/nginx-hardening/): Concrete nginx TLS, header and request-handling configuration with security explanations.
+- [File Upload Security Guide](https://secureaitool.com/guides/file-upload-security/): How to accept user uploads safely: validation, storage, serving and malware handling.
+- [How to Audit Your Site Before Applying for AdSense](https://secureaitool.com/guides/adsense-site-audit/): Pre-application audit covering content quality, navigation, legal pages, ad placement and privacy requirements
+- [Secret Rotation Best Practices](https://secureaitool.com/guides/secret-rotation/): How to design rotatable credentials, set rotation intervals, and automate the process safely.
+- [Vulnerability Prioritization Beyond CVSS](https://secureaitool.com/guides/cvss-prioritization/): Why base scores alone mislead and how to combine exploitability, exposure and asset value into a fix priority.
+- [Prompt Injection Defense in Depth](https://secureaitool.com/guides/prompt-injection-defense/): Layered defenses against prompt injection: prompt design, delimitation, tool controls, output filtering and mo
+- [Incident Response Timeline Guide](https://secureaitool.com/guides/incident-response-timeline/): How to build and use a precise incident timeline from alerts, logs and human actions, including a standard res
+- [OAuth 2.0 Security Pitfalls and How to Avoid Them](https://secureaitool.com/guides/oauth-pitfalls/): The most common OAuth implementation mistakes: redirect URI validation, PKCE, token storage and scope misuse.
+- [GraphQL Security Deep Dive](https://secureaitool.com/guides/graphql-security/): Securing GraphQL APIs against introspection abuse, batching attacks, depth bombs and broken authorization.
+- [Rate Limiting Algorithms Compared](https://secureaitool.com/guides/rate-limit-algorithms/): Fixed window, sliding window, token bucket and leaky bucket trade-offs for APIs and login endpoints.
+- [Webhook Security Best Practices](https://secureaitool.com/guides/webhook-security/): Authenticating webhooks with signatures, timestamps, replay protection and endpoint hardening.
+- [Secrets Management Architecture for Growing Teams](https://secureaitool.com/guides/secrets-architecture/): How to move from .env files to a managed secret store with rotation, access control and audit trails.
+- [Multi-Tenant Data Isolation Patterns](https://secureaitool.com/guides/multi-tenant-isolation/): Database, row-level and schema isolation models for SaaS, with the tests that prove tenants cannot cross.
+- [Security Logging That Actually Works](https://secureaitool.com/guides/security-logging/): What to log, how to structure it, and the detection rules small teams can actually maintain.
+- [TLS Certificate Lifecycle Management](https://secureaitool.com/guides/tls-lifecycle/): Automating issuance, renewal, monitoring and revocation without outages.
+- [Running Phishing Simulations for Employees](https://secureaitool.com/guides/phishing-simulation/): How to run safe, measurable phishing simulations and turn results into training.
+- [Zero Trust for Small Teams](https://secureaitool.com/guides/zero-trust-small-teams/): A pragmatic zero-trust implementation that does not require an enterprise budget.
+- [MCP vs OpenAPI vs Function Calling: Which to Use](https://secureaitool.com/guides/mcp-openapi-function/): Comparing the three dominant ways to connect LLMs to tools and data.
+- [Prompt Engineering Security Patterns](https://secureaitool.com/guides/prompt-security-patterns/): Secure prompt patterns: separation of instructions and data, output contracts and safe defaults.
+- [LLM Guardrail Bypass Testing](https://secureaitool.com/guides/guardrail-bypass/): How attackers bypass keyword filters and moderation, and how to test layered defenses.
+- [Cloud IAM Access Review Process](https://secureaitool.com/guides/iam-access-review/): A repeatable quarterly access review that removes stale permissions and unused keys.
+- [Kubernetes Network Policies in Practice](https://secureaitool.com/guides/k8s-network-policies/): Building default-deny and least-privilege network policies without breaking traffic.
+- [Dependency Scanning Tools and Workflow Comparison](https://secureaitool.com/guides/dependency-scanning/): Choosing and combining SCA, container and IaC scanners in a practical pipeline.
+- [Security Awareness Training Topics That Stick](https://secureaitool.com/guides/awareness-topics/): Twelve-month awareness curriculum for non-technical staff.
+- [API Gateway vs WAF: What Each Protects](https://secureaitool.com/guides/gateway-vs-waf/): Understanding the different jobs of gateways, WAFs and service meshes.
+- [Data Classification Guide for SaaS](https://secureaitool.com/guides/data-classification/): A simple four-level classification scheme and how it drives controls.
+- [Ransomware Preparedness and Recovery](https://secureaitool.com/guides/ransomware-prep/): Prevention, immutable backups and the decision framework for ransomware incidents.
+- [Security Metrics That Matter](https://secureaitool.com/guides/security-metrics/): Twelve metrics that track real risk reduction instead of vanity dashboards.
+- [Hashing vs Encryption: What's the Difference?](https://secureaitool.com/guides/hashing-vs-encryption/): Clear explanation of when to hash, when to encrypt, and why hashes are not reversible.
+- [What Is a Nonce in Cryptography?](https://secureaitool.com/guides/what-is-a-nonce/): Why a number-used-once protects encrypted sessions and how to generate one safely.
+- [JWT vs Session Cookies: Which Authentication to Use](https://secureaitool.com/guides/jwt-vs-session-cookies/): Trade-offs between stateless JWTs and server-side sessions for web applications.
+- [How to Store API Keys Safely](https://secureaitool.com/guides/how-to-store-api-keys/): Practical rules for keeping API keys out of code, browsers and Git.
+- [What Is HSTS and Why It Stops SSL Stripping](https://secureaitool.com/guides/what-is-hsts/): How HTTP Strict Transport Security forces browsers onto HTTPS.
+- [Salt vs Pepper: Secret Ingredients in Password Hashing](https://secureaitool.com/guides/salt-vs-pepper/): How salts and peppers differ and where each is stored.
+- [What Is Zero Trust Security?](https://secureaitool.com/guides/what-is-zero-trust/): The 'never trust, always verify' model explained in practical terms.
+- [Encryption at Rest vs In Transit](https://secureaitool.com/guides/encryption-at-rest-in-transit/): The two states of data and the controls that protect each.
+- [Rainbow Tables Explained and Why Salts Defeat Them](https://secureaitool.com/guides/rainbow-tables-explained/): How precomputed hash tables work and why unique salts make them impractical.
+- [Brute Force vs Credential Stuffing Attacks](https://secureaitool.com/guides/brute-force-vs-credential-stuffing/): Two distinct password attacks and the defenses for each.
+- [Types of Multi-Factor Authentication Compared](https://secureaitool.com/guides/mfa-types-compared/): SMS, authenticator apps, push and hardware keys ranked by security.
+- [What Are Passkeys and How They Replace Passwords](https://secureaitool.com/guides/passkeys-explained/): Passkey mechanics, sync and phishing resistance explained.
+- [Hardware Security Keys: A Buyer and Usage Guide](https://secureaitool.com/guides/hardware-security-keys/): How FIDO2 security keys work and where they fit.
+- [Man-in-the-Middle Attacks Explained](https://secureaitool.com/guides/man-in-the-middle/): How attackers intercept traffic and how TLS and certificate validation stop them.
+- [DDoS vs DoS: What's the Difference?](https://secureaitool.com/guides/ddos-vs-dos/): Distributed and single-source denial-of-service attacks and mitigation.
+- [DNS Security and DNSSEC Explained](https://secureaitool.com/guides/dns-security-dnssec/): How DNS spoofing works and what DNSSEC signs.
+- [Email Security: SPF, DKIM and DMARC Explained](https://secureaitool.com/guides/email-security-spf-dkim-dmarc/): The three DNS records that stop spoofed email.
+- [VPN Protocols Compared: WireGuard, OpenVPN, IKEv2](https://secureaitool.com/guides/vpn-protocols-compared/): Security and speed trade-offs of common VPN protocols.
+- [Phishing vs Spear Phishing: Targeted Attacks](https://secureaitool.com/guides/phishing-vs-spear-phishing/): Mass and targeted phishing and why spear attacks are more dangerous.
+- [The CIA Triad: Confidentiality, Integrity, Availability](https://secureaitool.com/guides/cia-triad/): The foundational model of information security.
+- [Defense in Depth: Layered Security Explained](https://secureaitool.com/guides/defense-in-depth/): Why overlapping controls reduce single points of failure.
+- [The Principle of Least Privilege Explained](https://secureaitool.com/guides/least-privilege/): Why users and services should receive minimum permissions.
+- [Docker Image Security Best Practices](https://secureaitool.com/guides/docker-image-security/): Scanning, minimal base images and registry protection.
+- [GDPR Security Requirements for Technical Teams](https://secureaitool.com/guides/gdpr-security-requirements/): The security and breach obligations GDPR actually imposes.
+- [SOC 2 Compliance Guide for Startups](https://secureaitool.com/guides/soc2-compliance-guide/): What SOC 2 trust criteria require and how to prepare evidence.

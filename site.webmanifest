@@ -1,0 +1,13 @@
+{
+  "name": "SecureAITool",
+  "short_name": "SecureAITool",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
