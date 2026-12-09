@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OWASP LLM Top 10 Explained for Engineering Teams | SecureAITool</title>
+<meta name="description" content="Plain-English breakdown of the OWASP Top 10 for LLM applications, with example failures and the concrete control for each entry.">
+<link rel="canonical" href="https://secureaitool.com/guides/owasp-llm-top10/index.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OWASP LLM Top 10 Explained for Engineering Teams | SecureAITool">
+<meta property="og:description" content="Plain-English breakdown of the OWASP Top 10 for LLM applications, with example failures and the concrete control for each entry.">
+<meta property="og:url" content="https://secureaitool.com/guides/owasp-llm-top10/index.html">
+<meta property="og:site_name" content="SecureAITool">
+<meta property="og:image" content="https://secureaitool.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OWASP LLM Top 10 Explained for Engineering Teams | SecureAITool">
+<meta name="twitter:description" content="Plain-English breakdown of the OWASP Top 10 for LLM applications, with example failures and the concrete control for each entry.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "OWASP LLM Top 10 Explained for Engineering Teams", "description": "Plain-English breakdown of the OWASP Top 10 for LLM applications, with example failures and the concrete control for each entry.", "datePublished": "2026-12-01", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "SecureAITool"}, "publisher": {"@type": "Organization", "name": "SecureAITool"}, "mainEntityOfPage": "https://secureaitool.com/guides/owasp-llm-top10/"}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+ <div class="container nav">
+  <a class="brand" href="/"><span class="logo">🛡</span>SecureAITool</a>
+  <button class="nav-toggle" aria-label="Menu">☰</button>
+  <nav class="nav-links"><a href="/" class="">Home</a><a href="/tools/" class="">All Tools</a><a href="/guides/" class="active">Guides</a><a href="/ai-security/" class="">AI Security</a><a href="/reports/" class="">Reports</a><a href="/advertise/" class="">Advertise</a><a href="/contact/" class="">Contact</a></nav>
+ </div>
+</header>
+
+<nav class="breadcrumb container"><a href="/">Home</a> <span>›</span> <a href="/guides/">Guides</a> <span>›</span> OWASP LLM Top 10 Explained for Engineering Teams</nav>
+<article class="article">
+ <h1>OWASP LLM Top 10 Explained for Engineering Teams</h1>
+ <div class="article-meta">Updated December 9, 2026 · By the SecureAITool team · Reviewed against OWASP, NIST and CISA references</div>
+ <span class="ad-label">Advertisement</span><div class="ad-slot leaderboard">Google AdSense / Direct Ad Placement</div>
+ <p>The OWASP Top 10 for LLM Applications maps the most damaging failure modes in systems built on language models. Each entry below includes what goes wrong and the control that gives the best return on effort.</p>
+<table><thead><tr><th>Entry</th><th>Failure example</th><th>Primary control</th></tr></thead><tbody><tr><td>LLM01 Prompt Injection</td><td>User overrides system instructions</td><td>Input delimitation + least-privilege tools</td></tr><tr><td>LLM02 Sensitive Information Disclosure</td><td>Model outputs PII or secrets</td><td>Output filtering + no secrets in prompts</td></tr><tr><td>LLM03 Supply Chain</td><td>Compromised model or package</td><td>Pinned dependencies, signed artifacts</td></tr><tr><td>LLM04 Data & Model Poisoning</td><td>Training/RAG data tampered</td><td>Source authentication, canary documents</td></tr><tr><td>LLM05 Improper Output Handling</td><td>Model output executed downstream</td><td>Treat output as untrusted; encode/validate</td></tr><tr><td>LLM06 Excessive Agency</td><td>Agent takes destructive actions</td><td>Scoped tools + human approval</td></tr><tr><td>LLM07 System Prompt Leakage</td><td>Hidden prompt extracted</td><td>Never put secrets in the prompt</td></tr><tr><td>LLM08 Vector Weaknesses</td><td>Cross-tenant embedding access</td><td>Per-tenant vector permissions</td></tr><tr><td>LLM09 Misinformation</td><td>Plausible hallucinated answers</td><td>Grounding + citations + evals</td></tr><tr><td>LLM10 Unbounded Consumption</td><td>Token floods cause cost/DoS</td><td>Quotas, rate limits, spending caps</td></tr></tbody></table>
+<div class="callout ">Two controls do most of the work across all ten entries: never trust model input or output as code, and give every agent the minimum tool permission it needs.</div>
+ <div class="eeat"><span class="avatar">SA</span>
+  <div><strong>Editorial review</strong><br>Our guides are reviewed by practitioners and cross-checked against authoritative sources including OWASP, NIST publications and CISA guidance. Technical questions can be sent through our <a href="/contact/">contact page</a>.</div></div>
+ <div class="sponsored-box">
+ <span class="sp-tag">Sponsored</span>
+ <p style="margin:8px 0">This guide is supported by vetted security products. Affiliate links are clearly marked.</p>
+ <a class="btn btn-primary btn-sm" href="/affiliate-disclosure/" rel="sponsored nofollow noopener" target="_blank" rel="noopener">Read disclosure →</a>
+</div>
+ <p style="margin-top:24px"><strong>Next guide:</strong> <a href="/guides/rag-security/">RAG Security: Risks and Mitigations for Retrieval-Augmented Generation →</a></p>
+</article>
+<footer class="site-footer">
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <a class="brand" href="/"><span class="logo">🛡</span>SecureAITool</a>
+    <p style="margin-top:12px">Free, browser-based AI &amp; web security tools. Every calculation runs locally on your device — no uploads, no tracking of your inputs.</p>
+   </div>
+   <div><h4>Legal</h4><ul><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/cookie-policy/">Cookie Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/affiliate-disclosure/">Affiliate Disclosure</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/dmca/">DMCA</a></li><li><a href="/refund-policy/">Refund Policy</a></li><li><a href="/advertising-policy/">Advertising Policy</a></li><li><a href="/vulnerability-disclosure/">Vulnerability Disclosure</a></li><li><a href="/acceptable-use/">Acceptable Use Policy</a></li></ul></div>
+   <div><h4>Resources</h4><ul>
+    <li><a href="/tools/">All 120 Tools</a></li>
+    <li><a href="/guides/">Security Guides</a></li>
+    <li><a href="/reports/">Premium Reports</a></li>
+    <li><a href="/about/">About Us</a></li>
+   </ul></div>
+   <div><h4>Business</h4><ul>
+    <li><a href="/advertise/">Advertise With Us</a></li>
+    <li><a href="/checkout/">Pricing &amp; Checkout</a></li>
+    <li><a href="/contact/">Contact</a></li>
+   </ul></div>
+  </div>
+  <div class="footer-bottom">
+   <span>© 2026 SecureAITool. All rights reserved.</span>
+   <span><a href="/.well-known/security.txt">Security.txt</a> · <a href="/sitemap.xml">Sitemap</a></span>
+  </div>
+ </div>
+</footer>
+<div class="cookie-banner" id="cookie-banner">
+ <div class="row">
+  <p>We use cookies for analytics and advertising as described in our <a href="/cookie-policy/">Cookie Policy</a>. You can accept or reject non-essential cookies.</p>
+  <button class="btn btn-primary btn-sm" data-consent="accepted">Accept</button>
+  <button class="btn btn-sm" data-consent="rejected">Reject</button>
+ </div>
+</div>
+<div class="fab"><a href="/contact/" title="Contact us">✉</a></div>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

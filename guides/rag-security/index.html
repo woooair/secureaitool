@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAG Security: Risks and Mitigations for Retrieval-Augmented Generation | SecureAITool</title>
+<meta name="description" content="How RAG pipelines fail — document poisoning, cross-tenant retrieval, embedding leakage — and the architecture that keeps retrieval safe.">
+<link rel="canonical" href="https://secureaitool.com/guides/rag-security/index.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RAG Security: Risks and Mitigations for Retrieval-Augmented Generation | SecureAITool">
+<meta property="og:description" content="How RAG pipelines fail — document poisoning, cross-tenant retrieval, embedding leakage — and the architecture that keeps retrieval safe.">
+<meta property="og:url" content="https://secureaitool.com/guides/rag-security/index.html">
+<meta property="og:site_name" content="SecureAITool">
+<meta property="og:image" content="https://secureaitool.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RAG Security: Risks and Mitigations for Retrieval-Augmented Generation | SecureAITool">
+<meta name="twitter:description" content="How RAG pipelines fail — document poisoning, cross-tenant retrieval, embedding leakage — and the architecture that keeps retrieval safe.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "RAG Security: Risks and Mitigations for Retrieval-Augmented Generation", "description": "How RAG pipelines fail — document poisoning, cross-tenant retrieval, embedding leakage — and the architecture that keeps retrieval safe.", "datePublished": "2026-12-01", "dateModified": "2026-12-09", "author": {"@type": "Organization", "name": "SecureAITool"}, "publisher": {"@type": "Organization", "name": "SecureAITool"}, "mainEntityOfPage": "https://secureaitool.com/guides/rag-security/"}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+ <div class="container nav">
+  <a class="brand" href="/"><span class="logo">🛡</span>SecureAITool</a>
+  <button class="nav-toggle" aria-label="Menu">☰</button>
+  <nav class="nav-links"><a href="/" class="">Home</a><a href="/tools/" class="">All Tools</a><a href="/guides/" class="active">Guides</a><a href="/ai-security/" class="">AI Security</a><a href="/reports/" class="">Reports</a><a href="/advertise/" class="">Advertise</a><a href="/contact/" class="">Contact</a></nav>
+ </div>
+</header>
+
+<nav class="breadcrumb container"><a href="/">Home</a> <span>›</span> <a href="/guides/">Guides</a> <span>›</span> RAG Security: Risks and Mitigations for Retrieval-Augmented Generation</nav>
+<article class="article">
+ <h1>RAG Security: Risks and Mitigations for Retrieval-Augmented Generation</h1>
+ <div class="article-meta">Updated December 9, 2026 · By the SecureAITool team · Reviewed against OWASP, NIST and CISA references</div>
+ <span class="ad-label">Advertisement</span><div class="ad-slot leaderboard">Google AdSense / Direct Ad Placement</div>
+ <h2>Why RAG has a unique attack surface</h2>
+<p>RAG adds a data layer the model trusts implicitly: retrieved chunks are presented as facts. If an attacker can influence what gets indexed or what gets retrieved, they influence every downstream answer.</p>
+<h2>Key risks</h2>
+<table><thead><tr><th>Risk</th><th>Mechanism</th><th>Mitigation</th></tr></thead><tbody><tr><td>Document poisoning</td><td>Attacker writes content that later retrieves as instructions</td><td>Authenticated write path; delimit retrieved chunks</td></tr><tr><td>Cross-tenant retrieval</td><td>Vector store ignores tenant boundaries</td><td>Tenant filters on every query; permissions inherited</td></tr><tr><td>Embedding inversion</td><td>Embeddings probed to reconstruct text</td><td>Access control on vectors; encryption at rest</td></tr><tr><td>Stale/conflicting data</td><td>Old docs contradict current policy</td><td>Versioning and expiry on indexed documents</td></tr></tbody></table>
+<h2>Reference architecture</h2>
+<ul class="checklist"><li>Ingest accepts content only from authenticated sources</li><li>Each chunk carries owner, tenant, classification metadata</li><li>Retrieval filters by tenant and permission before ranking</li><li>Chunks injected into prompts as delimited data, never instructions</li><li>Answers cite source documents for audit</li></ul>
+ <div class="eeat"><span class="avatar">SA</span>
+  <div><strong>Editorial review</strong><br>Our guides are reviewed by practitioners and cross-checked against authoritative sources including OWASP, NIST publications and CISA guidance. Technical questions can be sent through our <a href="/contact/">contact page</a>.</div></div>
+ <div class="sponsored-box">
+ <span class="sp-tag">Sponsored</span>
+ <p style="margin:8px 0">This guide is supported by vetted security products. Affiliate links are clearly marked.</p>
+ <a class="btn btn-primary btn-sm" href="/affiliate-disclosure/" rel="sponsored nofollow noopener" target="_blank" rel="noopener">Read disclosure →</a>
+</div>
+ <p style="margin-top:24px"><strong>Next guide:</strong> <a href="/guides/waf-comparison/">WAF Comparison: Cloudflare vs Bunny vs Fastly vs AWS →</a></p>
+</article>
+<footer class="site-footer">
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <a class="brand" href="/"><span class="logo">🛡</span>SecureAITool</a>
+    <p style="margin-top:12px">Free, browser-based AI &amp; web security tools. Every calculation runs locally on your device — no uploads, no tracking of your inputs.</p>
+   </div>
+   <div><h4>Legal</h4><ul><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/cookie-policy/">Cookie Policy</a></li><li><a href="/terms/">Terms of Use</a></li><li><a href="/affiliate-disclosure/">Affiliate Disclosure</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/dmca/">DMCA</a></li><li><a href="/refund-policy/">Refund Policy</a></li><li><a href="/advertising-policy/">Advertising Policy</a></li><li><a href="/vulnerability-disclosure/">Vulnerability Disclosure</a></li><li><a href="/acceptable-use/">Acceptable Use Policy</a></li></ul></div>
+   <div><h4>Resources</h4><ul>
+    <li><a href="/tools/">All 120 Tools</a></li>
+    <li><a href="/guides/">Security Guides</a></li>
+    <li><a href="/reports/">Premium Reports</a></li>
+    <li><a href="/about/">About Us</a></li>
+   </ul></div>
+   <div><h4>Business</h4><ul>
+    <li><a href="/advertise/">Advertise With Us</a></li>
+    <li><a href="/checkout/">Pricing &amp; Checkout</a></li>
+    <li><a href="/contact/">Contact</a></li>
+   </ul></div>
+  </div>
+  <div class="footer-bottom">
+   <span>© 2026 SecureAITool. All rights reserved.</span>
+   <span><a href="/.well-known/security.txt">Security.txt</a> · <a href="/sitemap.xml">Sitemap</a></span>
+  </div>
+ </div>
+</footer>
+<div class="cookie-banner" id="cookie-banner">
+ <div class="row">
+  <p>We use cookies for analytics and advertising as described in our <a href="/cookie-policy/">Cookie Policy</a>. You can accept or reject non-essential cookies.</p>
+  <button class="btn btn-primary btn-sm" data-consent="accepted">Accept</button>
+  <button class="btn btn-sm" data-consent="rejected">Reject</button>
+ </div>
+</div>
+<div class="fab"><a href="/contact/" title="Contact us">✉</a></div>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
